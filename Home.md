@@ -10,15 +10,6 @@ This is useful for incident response and forensics.
 
 ![Sample Output](http://i.imgur.com/M4XPUm3.png)
 
-$ python DNS_Decode_Qradar.py 
-Paste the base64 DNS payload here:  EsYAEAABAAAAAAABCXJ0Yi1jc3luYw1zbWFydGFkc2VydmVyA2NvbQAAAQABAAApEAAAAAAAAAA=
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 4806
-;; flags: ; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
-;; QUESTION SECTION:
-;rtb-csync.smartadserver.com.   IN      A
-;; ADDITIONAL SECTION:
-;OPT PSEUDOSECTION
-;EDNS: version: 0, flags: ; udp: 4096
-# Future Features
 
-Currently the script is very simple.  Down the road I'll allow multiple Base64 inputs from a file.
+
+Currently the script is very simple.  Down the road I'll allow multiple Base64 inputs from a file.  Maybe add a cool ASCII title when the program is run ;-)
