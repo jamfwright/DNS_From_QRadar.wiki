@@ -2,7 +2,7 @@
 
 # Usage
 
-The usage and function of this program are rather simple.  All you need to do is run the Python script and paste in the Base64 payload from a QRadar flow record.  The script uses dnslib to then output the DNS payload in a readable manner.
+The usage and function of this program are rather simple.  All you need to do is run the Python script.  When prompted paste in the Base64 payload from a QRadar flow record.  The script uses dnslib to then output the DNS payload in a readable manner.
 
 This is useful for incident response and forensics.
 
