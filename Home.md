@@ -16,9 +16,7 @@ Paste the base64 DNS payload here:  EsYAEAABAAAAAAABCXJ0Yi1jc3luYw1zbWFydGFkc2Vy
 ;rtb-csync.smartadserver.com.   IN      A
 ;; ADDITIONAL SECTION:
 ;OPT PSEUDOSECTION
-;EDNS: version: 0, flags: ; udp: 4096
-
-`
+;EDNS: version: 0, flags: ; udp: 4096`
 
 # Future Features
 
