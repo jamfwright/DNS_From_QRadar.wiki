@@ -8,6 +8,7 @@ This is useful for incident response and forensics.
 
 ## Example
 
+![Sample Output](http://i.imgur.com/M4XPUm3.png)
 
 $ python DNS_Decode_Qradar.py 
 Paste the base64 DNS payload here:  EsYAEAABAAAAAAABCXJ0Yi1jc3luYw1zbWFydGFkc2VydmVyA2NvbQAAAQABAAApEAAAAAAAAAA=
